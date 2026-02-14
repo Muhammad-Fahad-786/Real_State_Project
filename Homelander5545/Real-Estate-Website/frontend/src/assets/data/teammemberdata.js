@@ -1,5 +1,5 @@
 import bulluimage from '../images/bullu.png';
-import prayasimage from '../images/prayasdon.png';
+import fahadimage from '../images/fahaddon.png';
 
 export const teamMembers = [
     {
@@ -15,10 +15,10 @@ export const teamMembers = [
     },
     
     {
-      name: 'Prayas',
+      name: 'Muhammad Fahad',
       position: 'Chief Technology Officer',
       bio: "Tech innovator driving our platform's cutting-edge solutions.",
-      image: prayasimage,
+      image: fahadimage,
       social: {
         linkedin: '#',
         twitter: '#',
